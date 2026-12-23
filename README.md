@@ -38,13 +38,23 @@ Plataforma de avaliação formativa e recomendação personalizada de atividades
 
 Atuação como desenvolvedor backend: arquitetura, APIs REST, modelagem de dados, algoritmos de avaliação e recomendação, trilhas de aprendizagem e integração de IA com CrewAI e Google Gemini. A equipe entregou um protótipo integrado com 72 caminhos de API, 39 tabelas e seis agentes especializados de IA. O projeto também gerou um relato tecnológico em coautoria no CITec 2026.
 
-[Anais do CITec 2026](https://mpu.furg.br/?catid=34&id=341%3A15-22anais-mpu-2026-congresso-de-inovao-citec&view=article)
+[Backend – SoftSkills Lab](https://github.com/Projeto-Espelho/backend) · [Frontend – SoftSkills Lab](https://github.com/Projeto-Espelho/frontend) · [Anais do CITec 2026](https://mpu.furg.br/?catid=34&id=341%3A15-22anais-mpu-2026-congresso-de-inovao-citec&view=article)
 
 ### Agenda VivaUnimed — Residência em TIC 55 / BRISA e FURG
 
 Protótipo de sistema inteligente de listas de espera para apoiar o aproveitamento de vagas remanescentes em consultas médicas.
 
-Atuação como desenvolvedor frontend com React, TypeScript, Vite e Context API. Participação no desenvolvimento de oito módulos administrativos, totalizando 18 telas, e na integração com 35 endpoints REST.
+Atuação como desenvolvedor frontend com React, Vite e Context API. Participação no desenvolvimento de oito módulos administrativos, totalizando 18 telas, e na integração com 35 endpoints REST.
+
+[Monorepo](https://github.com/VivaUnimed/viva-unimed) · [Frontend](https://github.com/VivaUnimed/VivaUnimed-frontend)
+
+### Sistema Portuário
+
+Projeto acadêmico colaborativo para organização e controle de contêineres em um pátio portuário, com visualização de movimentações e informações operacionais.
+
+Contribuição no frontend utilizando React, TypeScript, Vite e Tailwind CSS, incluindo dashboards, interfaces de gerenciamento, autenticação e integração com APIs REST.
+
+[Frontend](https://github.com/Sistema-Portuario/frontend-SP)
 
 ## Pesquisa acadêmica
 
