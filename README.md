@@ -1,45 +1,64 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4039a8&height=120&section=header" />
+# Olá, eu sou Davi Santos 👋
 
-<div align="center">
+**Desenvolvedor Full Stack | React | Node.js | Python e FastAPI | IA Aplicada e RAG**
 
-# Olá, eu sou Antonio Davi Araújo dos Santos 👋
+Formação em Engenharia de Computação pela Universidade Federal do Rio Grande (FURG). Desenvolvo aplicações web, APIs REST, soluções backend e integrações de inteligência artificial, com experiência em projetos de pesquisa aplicada e inovação tecnológica.
 
-### Desenvolvedor Web Full Stack • Backend • Inteligência Artificial
+Atualmente, atuo no desenvolvimento da **ClarIA Task**, plataforma inteligente de gestão de projetos do Laboratório de Engenharia de Produção (LEP/FURG).
 
-Graduando em **Engenharia de Computação** na Universidade Federal do Rio Grande — **FURG**.
+[Portfólio](https://davisantoss.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/davisantoss/) · [Currículo Lattes](https://lattes.cnpq.br/7653539553465523)
 
-Desenvolvo aplicações web completas, APIs REST e integrações entre frontend, backend e banco de dados. Atualmente, também estou me especializando no desenvolvimento de **agentes inteligentes, aplicações com RAG e soluções de IA com Python**.
-</div>
+## Tecnologias
 
----
+| Área | Ferramentas e tecnologias |
+| --- | --- |
+| Frontend | React, TypeScript, JavaScript, Vite, HTML, CSS, Tailwind CSS |
+| Backend | Python, FastAPI, Node.js, Express, REST APIs, JWT, SQLAlchemy, Alembic |
+| Bancos de dados | PostgreSQL, MySQL, MongoDB, SQL |
+| Inteligência artificial | LangChain, LangGraph, CrewAI, Gemini, LLMs, RAG, PyTorch |
+| Desenvolvimento | Docker, Git, GitHub, Linux, testes e metodologias ágeis |
 
-## 👨‍💻 Sobre mim
+## Projetos aplicados
 
-- 🎓 Graduando em Engenharia de Computação na **FURG**.
-- 💻 Experiência com desenvolvimento **frontend, backend e full stack**.
-- 🔗 Desenvolvimento e integração de **APIs REST**, autenticação e bancos de dados.
-- 🐳 Uso de **Docker** e ambientes Linux no desenvolvimento de aplicações.
-- 🤖 Estudando **agentes de IA, LangChain, RAG e Python**.
-- 🧠 Pesquisando redes neurais **LSTM** aplicadas à predição de tendências no mercado brasileiro.
-- 🚀 Interesse profissional em backend, sistemas inteligentes e produtos digitais que resolvam problemas reais.
+### ClarIA Task — LEP/FURG
 
+Plataforma inteligente de planejamento, monitoramento e controle de projetos que combina Kanban e IA generativa para apoiar o refinamento técnico de tarefas, a gestão de dependências, a previsão de esforço e a recomendação de executores.
 
-## 📚 Atualmente estudando
+Atuação inicialmente em frontend e, desde setembro de 2026, em desenvolvimento full stack, utilizando React, Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic e integração com o GitHub.
 
-- Desenvolvimento de agentes inteligentes com **Python e LangChain**.
-- Arquiteturas **RAG**, embeddings, bancos vetoriais e re-ranking.
-- Integração de modelos de linguagem com APIs e sistemas web.
-- Redes neurais recorrentes e arquiteturas **LSTM**.
-- Boas práticas de arquitetura, testes, Docker e deploy.
+- Coautoria de software registrado no INPI: BR 51 2026 006691-3, de titularidade da FURG.
+- Coautoria de dois trabalhos nos anais do SEPROSUL e da MPU/FURG em 2026.
+- Primeiro lugar da equipe na categoria PIEMP do Demoday 2026.
 
----
+[Aplicação](https://claria-task.up.railway.app/) · [Notícia oficial da FURG](https://www.furg.br/noticias/noticias-pesquisa-e-inovacao/demoday-premia-projetos-da-pre-incubacao-e-do-piemp)
 
-<div align="center">
+### SoftSkills Lab — EMBRAPII Capacitação 4.0 / iTec-FURG
 
-### Vamos construir algo interessante juntos 🚀
+Plataforma de avaliação formativa e recomendação personalizada de atividades para o desenvolvimento de competências comportamentais, baseada no Big Five, no IPIP e em tecnologia persuasiva.
 
-[![GitHub](https://img.shields.io/badge/GitHub-DaviSant0s-181717?style=for-the-badge&logo=github)](https://github.com/DaviSant0s)
+Atuação como desenvolvedor backend: arquitetura, APIs REST, modelagem de dados, algoritmos de avaliação e recomendação, trilhas de aprendizagem e integração de IA com CrewAI e Google Gemini. A equipe entregou um protótipo integrado com 72 caminhos de API, 39 tabelas e seis agentes especializados de IA. O projeto também gerou um relato tecnológico em coautoria no CITec 2026.
 
-</div>
+[Anais do CITec 2026](https://mpu.furg.br/?catid=34&id=341%3A15-22anais-mpu-2026-congresso-de-inovao-citec&view=article)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4039a8&height=120&section=footer" />
+### Agenda VivaUnimed — Residência em TIC 55 / BRISA e FURG
+
+Protótipo de sistema inteligente de listas de espera para apoiar o aproveitamento de vagas remanescentes em consultas médicas.
+
+Atuação como desenvolvedor frontend com React, TypeScript, Vite e Context API. Participação no desenvolvimento de oito módulos administrativos, totalizando 18 telas, e na integração com 35 endpoints REST.
+
+## Pesquisa acadêmica
+
+**Trabalho de Conclusão de Curso:** Predição de Tendências em Ações do Mercado Brasileiro Utilizando Redes Neurais LSTM.
+
+Investigação de técnicas de aprendizado profundo aplicadas à classificação de tendências no mercado acionário brasileiro, utilizando Python, PyTorch, redes LSTM e agrupamento K-Means. Defesa realizada em dezembro de 2026.
+
+Interesses: inteligência artificial generativa, sistemas multiagentes, RAG, aprendizado de máquina, aprendizado profundo e engenharia de software.
+
+## Projetos pessoais e estudos públicos
+
+- [Portfólio pessoal](https://github.com/DaviSant0s/portfolio) — site profissional com React e Vite.
+- [SmartTranslator](https://github.com/DaviSant0s/SmartTranslator) — aplicação de tradução contextual com IA e TypeScript.
+- [LangChain e Python](https://github.com/DaviSant0s/langchain_python_openai) — exercícios de ferramentas, chat e RAG.
+- [LangGraph — orquestração de agentes](https://github.com/DaviSant0s/langgraph-orquestrando-agentes) — estudos e notebooks de agentes inteligentes.
+
+Os projetos institucionais são apresentados pelas minhas contribuições e resultados públicos, sem disponibilizar seus códigos privados.
